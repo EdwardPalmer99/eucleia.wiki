@@ -1,4 +1,3 @@
-# Description
 Functions in Eucleia are defined using the _func_ keyword. All function arguments must have a type declared explicitly (unlike other interpreted languages such as Python!). No return type currently can be specified which will be rectified later.
 
 # Example
