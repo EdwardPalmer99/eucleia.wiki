@@ -30,13 +30,12 @@ aString != output # true
 ```
 
 # Other Built-in Types:
-Please refer to [Array](Array).
 
-## Struct:
-Please refer to [Struct](Struct).
+## [Array](Array)
 
-## Class:
-Please refer to [Class](Class).
+## [Struct](Struct)
+
+## [Class](Class)
 
 
 
