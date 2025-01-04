@@ -29,9 +29,56 @@ string output = aString + " , world!"; # "hello, world!"
 aString != output # true
 ```
 
-# [Array](Array)
+# Array
+Currently, the array-type in Eucleia can support multiple different object types. There is no option for the coder to create an array of a single type.
 
-# [Struct](Struct)
+## Initializing an Array
+```
+array anArray = [1, 2, 3];
+```
+
+## Array Operations
+
+### Extend an Array:
+```
+anArray + [4] # [1, 2, 3, 4]
+```
+
+### Access/Mutate an Element:
+```
+anArray[0] = 0; # [0, 2, 3, 4]
+```
+
+## Improvements:
+- Require built-in 'methods' to pop(), insert(), clear(), append() elements.
+
+# Struct
+A struct can be defined in a similar way to C programs:
+```
+struct SomeStruct
+{
+    int a;
+    float b;
+    string c;
+};
+```
+
+## Instances
+```
+struct SomeStruct instance;
+instance.a = 1;
+instance.b = 1.0;
+instance.c = "hello";
+```
+
+## Inheritance
+A struct definition can extend an existing structure definition. The variable names defined in the parent cannot clash or be redefined.
+```
+struct AnotherStruct extends SomeStruct
+{
+    string d;
+};
+```
 
 # Class
 
