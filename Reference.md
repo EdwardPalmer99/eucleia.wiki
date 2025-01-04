@@ -1,7 +1,6 @@
-## Description
 References in Eucleia can be used to avoid `deep-copying` an object. Unlike Python, objects are implicitly copied unless a reference is explicitly used. References will be created in the same scope or a child-scope or any object they are linked to so there will be no issue with lifetimes. Additionally, references once bound to an object cannot be unbound or pointed to another.
 
-## Examples
+# Examples
 Int reference:
 ```
 int a = 3;
