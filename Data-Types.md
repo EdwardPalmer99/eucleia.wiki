@@ -41,7 +41,7 @@ array anArray = [1, 2, 3];
 ```
 anArray + [4] # [1, 2, 3, 4]
 ```
-### Access/Mutate element:
+#### Access/Mutate element:
 ```
 anArray[0] = 0; # [0, 2, 3, 4]
 ```
