@@ -49,7 +49,7 @@ anArray[0] = 0; # [0, 2, 3, 4]
 - Require built-in 'methods' to pop(), insert(), clear(), append() elements.
 
 ## Struct:
-Please refer to Struct page.
+Please refer to [Struct](Struct).
 
 ## Class:
 Please refer to [Class](Classes).
