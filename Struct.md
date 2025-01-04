@@ -1,4 +1,4 @@
-## Struct Definition
+# Definition
 A struct can be defined in a similar way to C programs:
 ```
 struct SomeStruct
@@ -9,7 +9,7 @@ struct SomeStruct
 };
 ```
 
-## Struct Instances
+# Instances
 ```
 struct SomeStruct instance;
 instance.a = 1;
@@ -17,7 +17,7 @@ instance.b = 1.0;
 instance.c = "hello";
 ```
 
-## Struct Inheritance
+# Inheritance
 A struct definition can extend an existing structure definition. The variable names defined in the parent cannot clash or be redefined.
 ```
 struct AnotherStruct extends SomeStruct
