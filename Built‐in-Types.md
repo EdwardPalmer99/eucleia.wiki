@@ -19,32 +19,27 @@ bool aBool = true;
 ```
 string aString = "hello";
 ```
-## String Operations
-### Addition:
+## Addition:
 ```
 string output = aString + " , world!"; # "hello, world!"
 ```
-### Equality:
+## Equality:
 ```
 aString != output # true
 ```
 
 # Array
 Currently, the array-type in Eucleia can support multiple different object types. There is no option for the coder to create an array of a single type.
-
-## Initializing an Array
 ```
 array anArray = [1, 2, 3];
 ```
 
-## Array Operations
-
-### Extend an Array:
+## Extend an Array:
 ```
 anArray + [4] # [1, 2, 3, 4]
 ```
 
-### Access/Mutate an Element:
+## Access/Mutate an Element:
 ```
 anArray[0] = 0; # [0, 2, 3, 4]
 ```
