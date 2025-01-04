@@ -1,41 +1,39 @@
-# Basic Types
-The four basic data-types are _int_, _float_, _bool_ and _string_.
-
-## Int
+# Int
 Keyword _int_ for long-signed integer type.
 ```
 int anInt = 1;
 ```
-## Float
+
+# Float
 Keyword _float_ for 64-bit floating-point type.
 ```
 float aFloat = 1.0;
 ```
-## Bool
+
+# Bool
 ```
 bool aBool = true;
 ```
-## String
+
+# String
 ```
 string aString = "hello";
 ```
-### String Operations
-#### Addition:
+## String Operations
+### Addition:
 ```
 string output = aString + " , world!"; # "hello, world!"
 ```
-#### Equality:
+### Equality:
 ```
 aString != output # true
 ```
 
-# Other Built-in Types:
+# [Array](Array)
 
-## [Array](Array)
+# [Struct](Struct)
 
-## [Struct](Struct)
-
-## [Class](Class)
+# [Class](Class)
 
 
 
