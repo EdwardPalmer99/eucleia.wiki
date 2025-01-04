@@ -12,7 +12,7 @@ class SquareMe
 };
 ```
 
-## Class Instance:
+## Class Instances
 Similar to in C with structs, we require the keyword _class_ followed by the class definition name and the instance name.
 ```
 class SquareMe instance;
