@@ -1,4 +1,3 @@
-# Description
 To write simple unit tests, import the _io_ module.
 
 ```
