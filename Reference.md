@@ -14,7 +14,7 @@ array someArray = [1, 2, 3];
 array &arrayRef = someArray;
 ```
 
-## Caveats
+# Caveats
 - Currently, we cannot have references to a struct/class member variable or an array member. This will be addressed in a later version.
 - No function argument references (so always pass by value which is not-ideal!). This will be addressed later.
 - No type checking for struct/class types.
