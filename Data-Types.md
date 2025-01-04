@@ -30,29 +30,13 @@ aString != output # true
 ```
 
 # Other Built-in Types:
-
-## Array
-```
-array anArray = [1, 2, 3];
-```
-### Array Operations
-
-#### Extend Array:
-```
-anArray + [4] # [1, 2, 3, 4]
-```
-#### Access/Mutate element:
-```
-anArray[0] = 0; # [0, 2, 3, 4]
-```
-### Improvements:
-- Require built-in 'methods' to pop(), insert(), clear(), append() elements.
+Please refer to [Array](Array).
 
 ## Struct:
 Please refer to [Struct](Struct).
 
 ## Class:
-Please refer to [Class](Classes).
+Please refer to [Class](Class).
 
 
 
