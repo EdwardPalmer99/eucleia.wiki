@@ -52,7 +52,7 @@ anArray[0] = 0; # [0, 2, 3, 4]
 Please refer to Struct page.
 
 ## Class:
-Please refer to Class page.
+Please refer to [Class](Classes).
 
 
 
