@@ -4,7 +4,7 @@ References in Eucleia can be used to avoid `deep-copying` an object. Unlike Pyth
 Int reference:
 ```
 int a = 3;
-int aRef = &a;
+int &aRef = a;
 
 aRef = 4; # now, a == 4
 ```
