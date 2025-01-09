@@ -1,7 +1,7 @@
-To write simple unit tests, import the _io_ module.
+To write simple unit tests, import the _test_ module.
 
 ```
-import <io>
+import <test>
 
 TEST(some_condition, "description of test case");
 ```
